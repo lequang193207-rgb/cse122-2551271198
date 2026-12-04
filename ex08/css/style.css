@@ -1,0 +1,157 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f3f6fa;
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.portal {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #cfd9e6;
+}
+
+.portal-header {
+    padding: 16px 20px;
+    border-bottom: 2px solid #1668C1;
+}
+
+.portal-header h1 {
+    margin: 0;
+    color: #1668C1;
+    font-size: 26px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    min-height: 600px;
+}
+
+.sidebar {
+    background-color: #f7f9fc;
+    border-right: 1px solid #d9e2ec;
+    padding: 16px;
+}
+
+.sidebar-title {
+    font-size: 12px;
+    font-weight: bold;
+    color: #555555;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+.sidebar a {
+    color: #1668C1;
+    text-decoration: none;
+    font-style: italic;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+.noi-dung {
+    padding: 16px 20px;
+}
+
+.chuyen-muc {
+    margin-bottom: 24px;
+}
+
+.thanh-chuyen-muc {
+    margin: 0 0 14px;
+    background-color: #1668C1;
+    color: #ffffff;
+    font-size: 15px;
+    padding: 6px 12px;
+    border-radius: 3px;
+}
+
+.bai-viet {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e6ecf2;
+}
+
+.bai-viet-chu h3 {
+    margin: 0 0 6px;
+    color: #1668C1;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.bai-viet-chu p {
+    margin: 0;
+    color: #333333;
+}
+
+.bai-viet img {
+    width: 140px;
+    height: 95px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 4px;
+}
+
+.ve-dau {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.ve-dau a {
+    color: #1668C1;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.ve-dau a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 680px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #d9e2ec;
+    }
+
+    .bai-viet {
+        flex-direction: column;
+    }
+
+    .bai-viet img {
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+    }
+}
