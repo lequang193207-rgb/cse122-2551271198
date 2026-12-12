@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff7ed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.the-dk {
+    width: 560px;
+    max-width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #fed7aa;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+.the-dk header {
+    margin-bottom: 20px;
+}
+
+.the-dk header h1 {
+    font-size: 24px;
+    color: #9a3412;
+    margin-bottom: 4px;
+}
+
+.the-dk header p {
+    font-size: 14px;
+    color: #7c2d12;
+}
+
+.nhom-truong {
+    margin-bottom: 16px;
+}
+
+.nhom-truong label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.nhom-truong input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.nhom-truong input.loi {
+    border: 2px solid #dc2626;
+    background: #fef2f2;
+}
+
+.nhom-truong input.ok {
+    border: 2px solid #16a34a;
+    background: #ffffff;
+}
+
+.tb {
+    font-size: 13px;
+    margin-top: 5px;
+    min-height: 18px;
+}
+
+.tb.loi {
+    color: #dc2626;
+}
+
+.tb.ok {
+    color: #16a34a;
+}
+
+button[type="submit"] {
+    width: 100%;
+    background: #c2410c;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+button[type="submit"]:hover {
+    background: #9a3412;
+}
