@@ -1,3 +1,9 @@
+﻿:root {
+  --primary-color: #0f766e;
+  --text-color: #1e293b;
+  --bg-color: #f8fafc;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
