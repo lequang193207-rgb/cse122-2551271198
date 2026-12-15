@@ -20,7 +20,8 @@ cse122-2551271198/
     ├── ex14/         # Thư viện ảnh tương tác (Interactive Gallery)
     ├── ex15/         # Danh sách công việc (To-Do List)
     ├── ex16/         # Kiểm tra biểu mẫu (Form Validation)
-    └── ex17/         # Trò chơi / Tương tác DOM (DOM Interaction)
+    ├── ex17/         # Trò chơi / Tương tác DOM (DOM Interaction)
+    └── ex18/         #“Bông điên điển” & Danh sách ẩm thực 2 cột
 ```
 
 Mỗi thư mục `exNN/` gồm:
