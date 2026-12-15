@@ -1,0 +1,151 @@
+:root {
+  --title-gold: #C9A227;
+  --border-orange: #E07B00;
+  --highlight-red: #dc2626;
+  --page-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-color: #1f2937;
+  --caption-color: #4b5563;
+  --radius: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  color: var(--text-color);
+  background-color: var(--page-bg);
+  touch-action: manipulation;
+}
+
+::selection {
+  background-color: var(--border-orange);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--border-orange);
+  outline-offset: 2px;
+}
+
+.page-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.destination-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+  background-color: var(--card-bg);
+  padding: 24px;
+  border-radius: var(--radius);
+}
+
+.destination-media {
+  margin: 0;
+}
+
+.destination-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  border-radius: var(--radius);
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.destination-media figcaption {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  font-style: italic;
+  text-align: center;
+  color: var(--caption-color);
+}
+
+.destination-body h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--title-gold);
+  text-shadow: 1px 1px 0 #8a6d14, 3px 3px 6px rgba(0, 0, 0, 0.22);
+}
+
+.content-box {
+  padding: 16px 20px;
+  border: 2px dashed var(--border-orange);
+  border-radius: var(--radius);
+}
+
+.content-box p {
+  margin: 0 0 12px;
+}
+
+.content-box p:last-child {
+  margin-bottom: 0;
+}
+
+.highlight {
+  color: var(--highlight-red);
+  font-weight: 700;
+}
+
+@media (max-width: 680px) {
+  body {
+    padding: 12px;
+  }
+
+  .destination-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #e5e7eb;
+    --caption-color: #9ca3af;
+    --highlight-red: #f87171;
+  }
+
+  .destination-media img {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+  }
+}
+
+@media (prefers-contrast: more) {
+  .content-box {
+    border-width: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  body {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 0;
+  }
+
+  .destination-card {
+    padding: 0;
+  }
+}
