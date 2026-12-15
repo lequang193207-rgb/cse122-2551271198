@@ -74,7 +74,7 @@ body {
   margin-bottom: 0;
 }
 
-.cot-bai p:first-of-type::first-letter {
+.cot-bai .article-content p:first-of-type::first-letter {
   float: left;
   font-size: 3rem;
   font-weight: 700;
@@ -90,9 +90,18 @@ body {
 .article-media img {
   display: block;
   width: 100%;
+  aspect-ratio: 4 / 3;
   height: auto;
   border-radius: 8px;
   object-fit: cover;
+}
+
+.article-media figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-style: italic;
+  text-align: center;
+  color: #4b5563;
 }
 
 .southern-flavors {
@@ -150,13 +159,12 @@ body {
     --aside-bg: #162919;
   }
 
-  .article-header h1,
-  .cot-bai p:first-of-type::first-letter {
-    color: #ff8a3d;
-  }
-
   .southern-flavors h2 {
     color: #66bb6a;
+  }
+
+  .article-media figcaption {
+    color: #9ca3af;
   }
 }
 
