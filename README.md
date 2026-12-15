@@ -21,8 +21,13 @@ Hoặc mở trực tiếp `exNN/index.html` bằng trình duyệt / Live Server 
 ```text
 cse122-2551271198/
 ├── ex01/ ... ex11/   # Chương 1: HTML5 Cơ bản & Thẻ ngữ nghĩa
-├── ex12/ ... ex17/   # Chương 2: Lập trình tương tác JavaScript
-├── ex18/             # Chương 3: CSS3 Hiện đại (thuần HTML5/CSS3, không có js/)
+├── ex12/             # Chương 2: Máy tính bỏ túi (Calculator)
+├── ex13/             # Đồng hồ & Đếm ngược (Clock & Countdown)
+├── ex14/             # Thư viện ảnh tương tác (Interactive Gallery)
+├── ex15/             # Danh sách công việc (To-Do List)
+├── ex16/             # Kiểm tra biểu mẫu (Form Validation)
+├── ex17/             # Trò chơi / Tương tác DOM (DOM Interaction)
+├── ex18/             # Chương 3: CSS3 hiện đại — “Bông điên điển” & danh sách ẩm thực 2 cột (thuần HTML5/CSS3, không có js/)
 ├── docs/             # Ảnh chụp giao diện minh họa
 ├── .gitignore
 ├── package.json
