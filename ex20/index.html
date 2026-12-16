@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter.">
+  <meta name="theme-color" content="#0d6efd">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Dương Đức Phong">
+  <title>Phòng thí nghiệm hiệu ứng ảnh — CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="lab-container">
+    <section class="khung-anh" aria-label="Khung trình diễn hiệu ứng ảnh">
+      <img id="roseImg" src="images/hoahong.gif" alt="Hoa hồng" width="260" height="260" decoding="async" class="fx-gray">
+      <p class="art-text">Special For You</p>
+    </section>
+
+    <nav class="thanh-nut" aria-label="Bảng chọn hiệu ứng">
+      <button type="button" class="fx-btn active" data-fx="fx-gray">Gray</button>
+      <button type="button" class="fx-btn" data-fx="fx-xray">Xray</button>
+      <button type="button" class="fx-btn" data-fx="fx-invert">Invert</button>
+      <button type="button" class="fx-btn" data-fx="fx-fliph">FlipH</button>
+      <button type="button" class="fx-btn" data-fx="fx-flipv">FlipV</button>
+      <button type="button" class="fx-btn" data-fx="fx-glow">Glow</button>
+      <button type="button" class="fx-btn" data-fx="fx-shadow">Shadow</button>
+      <button type="button" class="fx-btn" data-fx="fx-bold-shadow">Bold Shadow</button>
+      <button type="button" class="fx-btn" data-fx="fx-dropshadow">DropShadow</button>
+      <button type="button" class="fx-btn" data-fx="fx-blur">Blur</button>
+      <button type="button" class="fx-btn" data-fx="fx-wave">Wave</button>
+      <button type="button" class="fx-btn" data-fx="fx-mask">Mask</button>
+      <button type="button" class="fx-btn" data-fx="fx-alpha">Alpha</button>
+    </nav>
+
+    <svg class="svg-defs" width="0" height="0" aria-hidden="true">
+      <filter id="song">
+        <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+  </main>
+
+  <script>
+    'use strict';
+    const img = document.getElementById('roseImg');
+    const buttons = document.querySelectorAll('.fx-btn');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        img.className = btn.dataset.fx;
+      });
+    });
+  </script>
+</body>
+</html>
