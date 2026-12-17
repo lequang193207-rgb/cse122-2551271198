@@ -1,0 +1,82 @@
+:root {
+  --bg-page: #f1f5f9;
+  --frame-bg: #1c2226;
+  --btn-bg: #e2e8f0;
+  --btn-text: #0f172a;
+  --btn-active: #0d6efd;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg-page);
+  color: var(--btn-text);
+  touch-action: manipulation;
+}
+:focus-visible { outline: 2px solid var(--btn-active); outline-offset: 2px; }
+.lab-container { max-width: 780px; margin: 0 auto; text-align: center; }
+.khung-anh {
+  background: var(--frame-bg);
+  border-radius: 12px;
+  padding: 28px 20px;
+  margin-bottom: 20px;
+}
+.khung-anh img {
+  display: block;
+  margin: 0 auto 14px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease, mask-image 0.35s ease;
+}
+.art-text {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-style: italic;
+  background: linear-gradient(90deg, #fde047, #f59e0b, #fef08a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.fx-btn {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.fx-btn.active { background: var(--btn-active); color: #ffffff; }
+.svg-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.fx-gray { filter: grayscale(1); }
+.fx-xray { filter: grayscale(1) invert(1) contrast(1.4); }
+.fx-invert { filter: invert(1); }
+.fx-fliph { transform: scaleX(-1); }
+.fx-flipv { transform: scaleY(-1); }
+.fx-glow { filter: brightness(1.25) drop-shadow(0 0 14px #fde047); }
+.fx-shadow { filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.65)); }
+.fx-bold-shadow { filter: drop-shadow(10px 10px 2px rgba(255, 255, 255, 0.45)); }
+.fx-dropshadow { filter: drop-shadow(0 12px 18px rgba(13, 110, 253, 0.7)); }
+.fx-blur { filter: blur(4px); }
+.fx-wave { filter: url(#song); }
+.fx-mask { -webkit-mask-image: radial-gradient(circle, #000 50%, transparent 95%); mask-image: radial-gradient(circle, #000 50%, transparent 95%); }
+.fx-alpha { opacity: 0.45; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg-page: #0f172a; --btn-bg: #334155; --btn-text: #f8fafc; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .khung-anh img, .fx-btn { transition: none; }
+}
+@media print {
+  .thanh-nut { display: none; }
+}
