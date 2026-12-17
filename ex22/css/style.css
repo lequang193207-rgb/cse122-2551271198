@@ -1,0 +1,80 @@
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 28px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background-color: var(--nen);
+  color: var(--chu);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  touch-action: manipulation;
+}
+:focus-visible { outline: 2px solid var(--nhan); outline-offset: 2px; }
+.theme-wrapper { max-width: 920px; margin: 0 auto; }
+.thanh-dau {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.thanh-dau h1 { margin: 0; font-size: 1.75rem; color: var(--nhan); }
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--vien);
+  border-radius: 999px;
+  background-color: var(--the);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.cong-gat .knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+body.toi .cong-gat { background-color: var(--nhan); }
+body.toi .cong-gat .knob { transform: translateX(32px); }
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.info-card {
+  padding: 18px;
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.info-card h2 { margin: 0 0 8px; font-size: 1.1rem; color: var(--nhan); }
+.info-card p { margin: 0; line-height: 1.6; }
+.status-note { margin: 20px 0 0; font-weight: 600; color: var(--nhan); }
+@media (max-width: 680px) {
+  .cards-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body, .cong-gat, .cong-gat .knob, .info-card { transition: none; }
+}
+@media print { .cong-gat { display: none; } }
