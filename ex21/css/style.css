@@ -91,5 +91,6 @@ body {
   :root { --page-bg: #0f172a; --panel-bg: #1e293b; --text-color: #e2e8f0; }
   .portal-main h2 { color: #f87171; }
 }
+@media (prefers-contrast: more) { .demo-box { border-width: 2px; border-color: currentColor; } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
 @media print { .portal-menu, .portal-ads { display: none; } }
