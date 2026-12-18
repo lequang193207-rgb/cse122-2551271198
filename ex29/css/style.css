@@ -1,0 +1,14 @@
+:root {
+  --focus-ring: #0d6efd;
+}
+body { touch-action: manipulation; }
+:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+@media (max-width: 576px) {
+  .table { font-size: 0.875rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+@media print {
+  .pagination { display: none; }
+}
