@@ -29,6 +29,7 @@ cse122-2551271198/
 ├── ex17/             # Trò chơi / Tương tác DOM (DOM Interaction)
 ├── ex18/             # Chương 3: CSS3 hiện đại — “Bông điên điển” & danh sách ẩm thực 2 cột (thuần HTML5/CSS3, không có js/)
 ├── ex19/             # Chương 3: CSS3 hiện đại — Trang địa danh “Mũi Né” (thuần HTML5/CSS3, không có js/)
+├── ex20/             # Chương 3: Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter (không có js/)
 ├── docs/             # Ảnh chụp giao diện minh họa
 ├── .gitignore
 ├── package.json
@@ -38,6 +39,7 @@ cse122-2551271198/
 ## Ảnh chụp giao diện
 ![Giao diện Bài 18 — Bông điên điển](docs/ex18-preview.png)
 ![Giao diện Bài 19 — Mũi Né](docs/ex19-preview.png)
+![Giao diện Bài 20 — Phòng thí nghiệm hiệu ứng ảnh](docs/ex20-preview.png)
 
 ## Danh sách bài tập
 | Bài | Chủ đề | Công nghệ |
@@ -46,3 +48,4 @@ cse122-2551271198/
 | `ex12`–`ex17` | Chương 2: Tương tác DOM & Sự kiện | HTML5, CSS3, JS |
 | `ex18` | Bài viết “Bông điên điển” & Danh sách 2 cột | HTML5, CSS3 (thuần CSS, không có `js/`) |
 | `ex19` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | HTML5, CSS3 (thuần CSS, không có `js/`) |
+| `ex20` | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | HTML5, CSS3, SVG, JS |
