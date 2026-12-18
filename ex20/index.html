@@ -18,7 +18,7 @@
     </section>
 
     <nav class="thanh-nut" aria-label="Bảng chọn hiệu ứng">
-      <button type="button" class="fx-btn active" data-fx="fx-gray">Gray</button>
+      <button type="button" class="fx-btn active" data-fx="fx-gray" aria-pressed="true">Gray</button>
       <button type="button" class="fx-btn" data-fx="fx-xray">Xray</button>
       <button type="button" class="fx-btn" data-fx="fx-invert">Invert</button>
       <button type="button" class="fx-btn" data-fx="fx-fliph">FlipH</button>
@@ -47,8 +47,12 @@
     const buttons = document.querySelectorAll('.fx-btn');
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        buttons.forEach((b) => b.classList.remove('active'));
+        buttons.forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         img.className = btn.dataset.fx;
       });
     });
