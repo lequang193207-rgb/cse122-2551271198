@@ -77,6 +77,9 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .khung-anh img, .fx-btn { transition: none; }
 }
+@media (prefers-contrast: more) {
+  .fx-btn { border: 2px solid currentColor; }
+}
 @media print {
   .thanh-nut { display: none; }
 }
