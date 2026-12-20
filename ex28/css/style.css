@@ -14,6 +14,9 @@ body { touch-action: manipulation; }
 @media (max-width: 600px) {
   .carousel-item img { height: 240px; }
 }
+@media (prefers-contrast: more) {
+  .tab-content { border-width: 2px !important; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
