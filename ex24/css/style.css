@@ -37,6 +37,10 @@ body {
   box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
+.plan:hover:not(.hot) {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
 .plan.hot {
   border: 2px solid var(--indigo);
   transform: translateY(-10px);
@@ -68,7 +72,11 @@ body {
 .plan.hot .btn-plan { background-color: var(--indigo); color: #ffffff; }
 @media (max-width: 768px) {
   .pricing-grid { grid-template-columns: 1fr; }
-  .plan.hot { transform: none; }
+  .plan:hover:not(.hot) {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+.plan.hot { transform: none; }
 }
 @media (prefers-color-scheme: dark) {
   :root { --page-bg: #0f172a; --card-bg: #1e293b; --text-color: #f8fafc; --muted-color: #94a3b8; --border-color: #334155; }
@@ -79,5 +87,9 @@ body {
 }
 @media print {
   .plan { box-shadow: none; }
-  .plan.hot { transform: none; }
+  .plan:hover:not(.hot) {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+.plan.hot { transform: none; }
 }
