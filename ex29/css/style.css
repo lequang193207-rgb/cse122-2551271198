@@ -2,6 +2,7 @@
   --focus-ring: #0d6efd;
 }
 body { touch-action: manipulation; }
+::selection { background: var(--focus-ring); color: #fff; }
 :focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 @media (max-width: 576px) {
   .table { font-size: 0.875rem; }
