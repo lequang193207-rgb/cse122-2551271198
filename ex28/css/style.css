@@ -12,6 +12,7 @@ body { touch-action: manipulation; }
   height: var(--slide-h);
   object-fit: cover;
 }
+.tab-content { scroll-margin-top: 16px; }
 @media (max-width: 600px) {
   .carousel-item img { height: 240px; }
 }
