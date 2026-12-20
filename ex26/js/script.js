@@ -8,6 +8,7 @@ if (frmClb && ketQua) {
     e.preventDefault();
     if (!frmClb.checkValidity()) {
       frmClb.reportValidity();
+      frmClb.querySelector(':invalid')?.focus();
       return;
     }
     const hoTen = document.getElementById('hoTen').value.trim();
