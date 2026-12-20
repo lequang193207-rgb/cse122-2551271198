@@ -9,6 +9,9 @@ body { touch-action: manipulation; }
 @media (max-width: 576px) {
   .club-card { border-radius: 0; }
 }
+@media (prefers-contrast: more) {
+  .club-card, .form-control { border: 2px solid currentColor; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
