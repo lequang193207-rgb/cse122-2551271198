@@ -7,6 +7,7 @@ body { touch-action: manipulation; }
 .sidebar {
   width: var(--sidebar-w);
 }
+.sidebar .nav-link { transition: background-color 0.2s ease, color 0.2s ease; }
 .progress {
   --bs-progress-height: 6px;
 }
