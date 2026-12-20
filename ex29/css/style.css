@@ -15,7 +15,7 @@ body { touch-action: manipulation; }
   .table th, .table td { border-width: 2px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none; }
 }
 @media print {
   .pagination { display: none; }
