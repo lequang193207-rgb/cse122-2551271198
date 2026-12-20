@@ -54,5 +54,11 @@
 </div>
 </main>
 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module">
+const tabs = document.querySelectorAll('[data-bs-toggle="tab"]');
+tabs.forEach((t) => t.addEventListener('click', () => {
+  tabs.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+}));
+</script>
 </body>
 </html>
