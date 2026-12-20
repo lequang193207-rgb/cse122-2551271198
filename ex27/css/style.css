@@ -2,6 +2,7 @@
   --tour-img-h: 175px;
 }
 body { touch-action: manipulation; }
+::selection { background: #dc3545; color: #fff; }
 :focus-visible { outline: 2px solid #dc3545; outline-offset: 2px; }
 .card-img-top {
   height: var(--tour-img-h);
