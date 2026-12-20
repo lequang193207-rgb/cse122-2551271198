@@ -50,5 +50,13 @@
 </div>
 </div>
 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module">
+const links = document.querySelectorAll('.sidebar .nav-link');
+links.forEach((a) => a.addEventListener('click', () => {
+  links.forEach((x) => x.classList.remove('active', 'bg-primary'));
+  a.classList.add('active', 'bg-primary');
+  a.classList.remove('fg-opacity-50');
+}));
+</script>
 </body>
 </html>
