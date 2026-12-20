@@ -8,6 +8,9 @@ body { touch-action: manipulation; }
 @media (max-width: 576px) {
   .table { font-size: 0.875rem; }
 }
+@media (prefers-color-scheme: dark) {
+  .card { border-color: #334155; }
+}
 @media (prefers-contrast: more) {
   .table th, .table td { border-width: 2px; }
 }
