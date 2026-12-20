@@ -16,6 +16,9 @@ body { touch-action: manipulation; }
 @media (max-width: 600px) {
   .carousel-item img { height: 240px; }
 }
+@media (prefers-color-scheme: dark) {
+  .tab-content { border-color: #334155 !important; }
+}
 @media (prefers-contrast: more) {
   .tab-content { border-width: 2px !important; }
 }
