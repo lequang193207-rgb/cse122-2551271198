@@ -24,15 +24,10 @@ cse122-2551271198/
 ├── ex12/ ... ex17/   # Chương 2: Lập trình tương tác JavaScript
 ├── ex18/ ... ex24/   # Chương 3: CSS3 Hiện đại — Bố cục & Hiệu ứng
 ├── ex25/ ... ex30/   # Chương 4: Bootstrap 6 (6.0.0-alpha.2)
-├── docs/             # Ảnh chụp giao diện minh họa
 ├── .gitignore
 ├── package.json
 └── README.md
 ```
-
-## Ảnh chụp giao diện
-![ex18](docs/ex18-preview.png) ![ex19](docs/ex19-preview.png) ![ex20](docs/ex20-preview.png)
-![ex21](docs/ex21-preview.png) ![ex22](docs/ex22-preview.png) ![ex23](docs/ex23-preview.png) ![ex24](docs/ex24-preview.png)
 
 ## Danh sách bài tập
 | Bài | Chủ đề & Kỹ thuật chính | Công nghệ |
@@ -46,3 +41,4 @@ cse122-2551271198/
 | `ex22` | Chuyển đổi Sáng/Tối (`:root`, `body.toi`, `aria-live`) | HTML5, CSS3, JS |
 | `ex23` | Thư viện ảnh Hover Zoom (`scale(1.12)`, gradient overlay) | HTML5, CSS3 |
 | `ex24` | Bảng giá 3 gói (`flex: 1`, `translateY(-10px)`, responsive) | HTML5, CSS3 |
+| `ex25`–`ex30` | Chương 4: Navbar Drawer, Form, Dialog, Carousel, Table, Dashboard | HTML5, CSS3, Bootstrap 6 |
