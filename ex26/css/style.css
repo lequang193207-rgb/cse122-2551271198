@@ -2,6 +2,7 @@
   --club-max-w: 720px;
 }
 body { touch-action: manipulation; }
+::selection { background: #198754; color: #fff; }
 :focus-visible { outline: 2px solid #198754; outline-offset: 2px; }
 .club-card {
   max-width: var(--club-max-w);
