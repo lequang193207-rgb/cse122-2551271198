@@ -17,13 +17,13 @@ body { touch-action: manipulation; }
   .carousel-item img { height: 240px; }
 }
 @media (prefers-color-scheme: dark) {
-  .tab-content { border-color: #334155 !important; }
+  .tab-content { border-color: #334155; }
 }
 @media (prefers-contrast: more) {
-  .tab-content { border-width: 2px !important; }
+  .tab-content { border-width: 2px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none; }
 }
 @media print {
   .carousel-overlay-controls { display: none; }
