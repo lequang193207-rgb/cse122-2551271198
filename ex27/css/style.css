@@ -17,7 +17,7 @@ body { touch-action: manipulation; }
   .card, .accordion { border: 2px solid currentColor; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none; }
 }
 @media print {
   button, .dialog { display: none; }
