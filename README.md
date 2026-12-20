@@ -41,4 +41,9 @@ cse122-2551271198/
 | `ex22` | Chuyển đổi Sáng/Tối (`:root`, `body.toi`, `aria-live`) | HTML5, CSS3, JS |
 | `ex23` | Thư viện ảnh Hover Zoom (`scale(1.12)`, gradient overlay) | HTML5, CSS3 |
 | `ex24` | Bảng giá 3 gói (`flex: 1`, `translateY(-10px)`, responsive) | HTML5, CSS3 |
-| `ex25`–`ex30` | Chương 4: Navbar Drawer, Form, Dialog, Carousel, Table, Dashboard | HTML5, CSS3, Bootstrap 6 |
+| `ex25` | Trang du lịch (`navbar`, `dialog.drawer`, Grid 12 cột) | HTML5, CSS3, BS6 |
+| `ex26` | Form đăng ký CLB (`data-bs-validate`, `js/script.js`) | HTML5, CSS3, JS, BS6 |
+| `ex27` | Danh lam thắng cảnh (`card`, `dialog`, `details.accordion`) | HTML5, CSS3, JS, BS6 |
+| `ex28` | Trình chiếu (`carousel-overlay`, `nav-pills`, `tab-pane`) | HTML5, CSS3, JS, BS6 |
+| `ex29` | Bảng kết quả học tập (`table-striped`, `pagination`) | HTML5, CSS3, JS, BS6 |
+| `ex30` | Admin Dashboard (`sidebar`, KPI `progress`, `list-group`) | HTML5, CSS3, JS, BS6 |
