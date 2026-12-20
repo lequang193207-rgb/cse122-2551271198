@@ -15,10 +15,10 @@ body { touch-action: manipulation; }
   .sidebar { width: 100%; }
 }
 @media (prefers-contrast: more) {
-  .card { border: 2px solid currentColor !important; }
+  .card { border: 2px solid currentColor; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none; }
 }
 @media print {
   .sidebar, button { display: none; }
