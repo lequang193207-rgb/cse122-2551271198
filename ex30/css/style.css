@@ -12,6 +12,9 @@ body { touch-action: manipulation; }
 @media (max-width: 768px) {
   .sidebar { width: 100%; }
 }
+@media (prefers-contrast: more) {
+  .card { border: 2px solid currentColor !important; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
